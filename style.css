@@ -1,0 +1,307 @@
+html,
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        url(images/backdrop.png),
+        radial-gradient(#11176f, #1a0a2a);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: aliceblue;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* ORBIT PATH*/
+.orbit {
+    border: 2px dashed #ffffff80;
+    animation: glow 5s ease-in-out infinite;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.orbit-mercury {
+    width: 160px;
+    height: 160px;
+}
+
+.orbit-venus {
+    width: 240px;
+    height: 240px;
+}
+
+.orbit-earth {
+    width: 320px;
+    height: 320px;
+}
+
+.orbit-mars {
+    width: 400px;
+    height: 400px;
+}
+
+.orbit-jupiter {
+    width: 500px;
+    height: 500px;
+}
+
+.orbit-saturn {
+    width: 580px;
+    height: 580px;
+}
+
+.orbit-uranus {
+    width: 640px;
+    height: 640px;
+}
+
+.orbit-neptune {
+    width: 700px;
+    height: 700px;
+}
+
+@keyframes glow {
+    0% {}
+
+    50% {
+        border: 1.5px dashed #ffffff80;
+        box-shadow: 0 0 10px #ffffff80;
+    }
+
+    100% {}
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+    background:
+        url('https://pngimg.com/uploads/sun/sun_PNG13428.png'),
+        radial-gradient(#f7d98c, #f6d163, #eb8e4c, #d7480f);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 0 30px goldenrod;
+}
+
+/* PLANET  ORBITS */
+
+.mercury {
+    width: 35px;
+    height: 35px;
+    background-image: url('https://www.pngplay.com/wp-content/uploads/9/Mercury-Planet-PNG-Background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit1 2.5s linear infinite forwards;
+}
+
+@keyframes orbit1 {
+    0% {
+        transform: rotateZ(0) translate(80px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(80px) rotateZ(-360deg);
+    }
+}
+
+
+.venus {
+    width: 41.5px;
+    height: 41.5px;
+    background-image: url('https://www.pngall.com/wp-content/uploads/11/Venus-PNG-Photo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit2 3.5s linear infinite forwards;
+}
+
+@keyframes orbit2 {
+    0% {
+        transform: rotateZ(0) translate(120px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(120px) rotateZ(-360deg);
+    }
+}
+
+.earth {
+    width: 40px;
+    height: 40px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxCSud_pgHEI3s7eaaUMIrmEwypYjnLYSuQ&s');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 100%;
+    padding: 0;
+    position: absolute;
+    animation: orbit3 4.5s linear infinite forwards;
+}
+
+@keyframes orbit3 {
+    0% {
+        transform: rotateZ(0) translate(160px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(160px) rotateZ(-360deg);
+    }
+}
+
+.mars {
+    width: 45px;
+    height: 45px;
+    background-image: url('https://pngimg.com/uploads/mars_planet/mars_planet_PNG7.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit4 5.5s linear infinite forwards;
+}
+
+@keyframes orbit4 {
+    0% {
+        transform: rotateZ(0) translate(200px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(200px) rotateZ(-360deg);
+    }
+}
+
+.jupiter {
+    width: 80px;
+    height: 80px;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/052/610/568/non_2x/jupiter-planet-clipart-transparent-background-free-png.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit5 6.5s linear infinite forwards;
+}
+
+@keyframes orbit5 {
+    0% {
+        transform: rotateZ(0) translate(250px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(250px) rotateZ(-360deg);
+    }
+}
+
+.saturn {
+    width: 75px;
+    height: 75px;
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/055/453/873/small/planet-saturn-with-ring-system-isolated-on-transparent-background-free-png.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit6 7.5s linear infinite forwards;
+}
+
+@keyframes orbit6 {
+    0% {
+        transform: rotateZ(0) translate(290px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(290px) rotateZ(-360deg);
+    }
+}
+
+.uranus {
+    width: 70px;
+    height: 70px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit7 8.5s linear infinite forwards;
+}
+
+@keyframes orbit7 {
+    0% {
+        transform: rotateZ(0) translate(320px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(320px) rotateZ(-360deg);
+    }
+}
+
+.neptune {
+    width: 72px;
+    height: 72px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    animation: orbit8 9.5s linear infinite forwards;
+}
+
+@keyframes orbit8 {
+    0% {
+        transform: rotateZ(0) translate(350px) rotateZ(0);
+    }
+
+    100% {
+        transform: rotateZ(360deg) translate(350px) rotateZ(-360deg);
+    }
+}
